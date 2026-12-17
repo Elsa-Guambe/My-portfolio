@@ -1,0 +1,50 @@
+ body{
+    background-color: var(--background-color);
+    color: #ffffff;
+
+}
+
+ @media (min-width: 1024px) {
+    .pj{
+     color: #ffffff;
+    font-size: clamp(70px,10vw,140px);
+    font-weight: 400;
+    line-height: 0.9;
+    position: relative;
+}
+ }
+
+main{
+     margin-top: 3.2rem;
+    margin-left: 8rem;
+}
+div{
+    color: grey;
+    display: flex;
+    justify-content: space-between;
+     margin-top: 3.2rem;
+     margin-right: 2rem;
+
+   &:hover{
+    color: #ffffff;
+
+   } 
+
+
+}
+
+
+
+ @media(min-width: 1024px) {
+    h2{
+    margin-top: 3.2rem;
+    font-size: 36px
+}
+ }
+
+ @media(min-width: 380px) {
+    h2{
+    margin-top: 3.2rem;
+    font-size: 36px
+}
+ }

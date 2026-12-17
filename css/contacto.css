@@ -1,0 +1,93 @@
+body{
+    background-color: var(--background-color);
+    color: #ffffff;
+
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 4rem;
+  background-color: #C8B6FF;
+
+
+
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+.row div {
+  flex: 1;
+}
+
+label {
+  display: flex;
+  font-weight:lighter;
+  margin-top: 10px;
+}
+
+input, textarea {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid rgb(236, 232, 232);
+  background-color: transparent;
+  outline: none;
+  padding: 5px 0px;
+  
+
+  
+}
+
+button {
+  margin-top: 15px;
+  cursor: pointer;
+  align-self: center;
+  padding: 8px 16px;
+  border: none;
+  background-color: #000000;
+  color: #ffffff;
+    border: none;
+    border-radius: 40px;
+    width: 5rem;
+    height: 2rem;
+
+}
+
+@media ( min-width:1024px) {
+    button{
+    border: none;
+    border-radius: 40px;
+    width: 6rem;
+    height: 2rem;
+}
+main{
+    display: flex;
+}
+
+.salutation{
+    color: #ffffff;
+    font-size: clamp(140px,10vw,140px);
+    font-weight: 400;
+    line-height: 0.9;
+    position: relative;
+}
+}
+
+main{
+    justify-content: center;
+    align-items: center;
+}
+
+.salutation{
+    color: #ffffff;
+    font-size: clamp(140px,10vw,140px);
+    font-weight: 400;
+    line-height: 0.9;
+    position: relative;
+}

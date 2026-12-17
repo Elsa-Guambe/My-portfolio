@@ -1,0 +1,110 @@
+/*
+==============================================
+    0.resets
+==============================================
+*/
+*,
+*::before,
+*::after {
+
+    margin: 0;
+    padding: 0;
+}
+/*
+=============================================
+    1. Variaveis
+===========================================
+*/
+:root { 
+    /*topografia*/
+
+    --h1-lg: 48px;
+    --h1-sm: 32px;
+    
+    --h2-lg: 36px;
+    --h2-sm: 24px;
+
+    --h3-lg: 28px;
+    --h2-sm: 20px;
+    --body: 16px;
+    --buttons: 16px;
+    --input: 16px;
+
+    /* cores*/
+
+    --background-color: #000000;
+    --color: #ffffff;
+    --background-surface: #C8B6FF;
+    --color-accent: #d8c52c;
+    --color-muted: #F9E9EC;
+    --border-color: #333333;
+
+    /* espacamento*/
+       --spacing-page: 6%;
+
+}
+
+/*
+================================================
+    2. Header
+================================================
+*/
+
+/*   TODO: Estilizacao do header aqui*/
+
+ .title{
+    height: 7rem;
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+ 
+
+nav{
+    margin-top: 3.2rem;
+    margin-right: 30rem;
+    
+
+}
+
+
+.nav-bar nav,a{
+    text-decoration: none;
+    margin-left: 1rem;
+    color: var(--color);
+    justify-content: space-around;
+    gap: 400px;
+
+
+
+    &:hover{
+        text-decoration: underline 2px;
+        transition: 0.2s;
+
+    }
+}
+
+    header{
+        display: flex;
+    }
+
+header{
+    justify-content: space-between;
+    margin-left: 8rem;
+}
+
+h1 samp{
+    font-size: 20px;
+}
+
+/*
+==============================
+    footer
+=============================
+*/
+footer{
+     margin-left: 8rem;
+      margin-top: 5.2rem;
+}
+
